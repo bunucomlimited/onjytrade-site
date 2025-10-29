@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OnjyTrade LTD – Online Retail Business</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background: #fafafa;
+      color: #222;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    header h1 {
+      font-size: 1.4rem;
+      margin: 0;
+      color: #007aff;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+      margin-left: 20px;
+      font-weight: 500;
+    }
+    .lang-toggle {
+      margin-left: 20px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      color: #007aff;
+      border: none;
+      background: none;
+    }
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #007aff, #00c6ff);
+      color: white;
+    }
+    .hero h2 {
+      font-size: 2.2rem;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto;
+      opacity: 0.9;
+    }
+    .section {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+    .section h3 {
+      font-size: 1.6rem;
+      margin-bottom: 20px;
+      color: #007aff;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    .product {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+      padding: 20px;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #f0f0f0;
+      font-size: 0.9rem;
+      color: #555;
+    }
+    footer a {
+      color: #007aff;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>OnjyTrade LTD</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#policy">Privacy Policy</a>
+      <a href="#terms">Terms</a>
+      <a href="#contact">Contact</a>
+      <button class="lang-toggle" onclick="toggleLang()">PL / EN</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2 data-en="Modern Retail. Simple. Online." data-pl="Nowoczesny handel detaliczny. Prosto. Online.">Modern Retail. Simple. Online.</h2>
+    <p data-en="OnjyTrade LTD specializes in online retail sales of quality products — delivered quickly, securely, and with care."
+       data-pl="OnjyTrade LTD specjalizuje się w sprzedaży detalicznej online wysokiej jakości produktów — dostarczanych szybko, bezpiecznie i z troską.">
+      OnjyTrade LTD specializes in online retail sales of quality products — delivered quickly, securely, and with care.
+    </p>
+  </section>
+
+  <section id="about" class="section">
+    <h3 data-en="About Our Business" data-pl="O naszej firmie">About Our Business</h3>
+    <p data-en="OnjyTrade LTD is a modern online retail company focused on providing customers across Europe with affordable and high-quality products. We operate entirely online — from product presentation to secure checkout and fast shipping."
+       data-pl="OnjyTrade LTD to nowoczesna firma handlu detalicznego online, skupiona na dostarczaniu klientom w całej Europie przystępnych cenowo i wysokiej jakości produktów. Działamy w pełni online — od prezentacji produktów po bezpieczną płatność i szybką wysyłkę.">
+       OnjyTrade LTD is a modern online retail company focused on providing customers across Europe with affordable and high-quality products. We operate entirely online — from product presentation to secure checkout and fast shipping.
+    </p>
+  </section>
+
+  <section id="products" class="section">
+    <h3 data-en="Our Products" data-pl="Nasze produkty">Our Products</h3>
+    <div class="products">
+      <div class="product">
+        <img src="https://via.placeholder.com/300x200" alt="Product 1">
+        <h4 data-en="Home & Lifestyle" data-pl="Dom i styl życia">Home & Lifestyle</h4>
+        <p data-en="Useful and elegant items that make everyday life easier."
+           data-pl="Przydatne i eleganckie przedmioty, które ułatwiają codzienne życie.">
+           Useful and elegant items that make everyday life easier.
+        </p>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/300x200" alt="Product 2">
+        <h4 data-en="Electronics" data-pl="Elektronika">Electronics</h4>
+        <p data-en="Modern gadgets and accessories available online."
+           data-pl="Nowoczesne gadżety i akcesoria dostępne online.">
+           Modern gadgets and accessories available online.
+        </p>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/300x200" alt="Product 3">
+        <h4 data-en="Beauty & Accessories" data-pl="Uroda i akcesoria">Beauty & Accessories</h4>
+        <p data-en="Trusted products delivered with care straight to your door."
+           data-pl="Zaufane produkty dostarczane z troską prosto pod Twój adres.">
+           Trusted products delivered with care straight to your door.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="policy" class="section">
+    <h3 data-en="Privacy Policy" data-pl="Polityka prywatności">Privacy Policy</h3>
+    <p data-en="OnjyTrade LTD respects your privacy and processes your data in accordance with applicable regulations. Personal data provided during purchases or contact are used only for order processing and communication. We do not share or sell data to third parties."
+       data-pl="OnjyTrade LTD szanuje Twoją prywatność i przetwarza dane zgodnie z obowiązującymi przepisami. Dane osobowe przekazane podczas zakupu lub kontaktu są wykorzystywane wyłącznie do realizacji zamówienia i komunikacji. Nie udostępniamy ani nie sprzedajemy danych osobom trzecim.">
+       OnjyTrade LTD respects your privacy and processes your data in accordance with applicable regulations. Personal data provided during purchases or contact are used only for order processing and communication. We do not share or sell data to third parties.
+    </p>
+  </section>
+
+  <section id="terms" class="section">
+    <h3 data-en="Terms of Sale" data-pl="Regulamin sprzedaży">Terms of Sale</h3>
+    <p data-en="All products presented on our website are available for retail purchase online. Prices include applicable taxes. Orders are processed upon payment confirmation, and shipping times depend on the destination country. Customers have the right to return goods within 14 days of receipt, provided the product remains unused and in original packaging."
+       data-pl="Wszystkie produkty prezentowane na naszej stronie są dostępne do sprzedaży detalicznej online. Ceny zawierają obowiązujące podatki. Zamówienia realizowane są po potwierdzeniu płatności, a czas dostawy zależy od kraju przeznaczenia. Klient ma prawo zwrócić towar w ciągu 14 dni od otrzymania, pod warunkiem, że produkt nie był używany i znajduje się w oryginalnym opakowaniu.">
+       All products presented on our website are available for retail purchase online. Prices include applicable taxes. Orders are processed upon payment confirmation, and shipping times depend on the destination country. Customers have the right to return goods within 14 days of receipt, provided the product remains unused and in original packaging.
+    </p>
+  </section>
+
+  <section id="contact" class="section">
+    <h3 data-en="Contact" data-pl="Kontakt">Contact</h3>
+    <p data-en="Have a question? Reach us via email at "
+       data-pl="Masz pytanie? Skontaktuj się z nami pod adresem: ">
+       Have a question? Reach us via email at 
+      <a href="mailto:onjytradeltd@outlook.com">onjytradeltd@outlook.com</a>
+    </p>
+  </section>
+
+  <footer>
+    © 2025 OnjyTrade LTD – Registered Online Retail Business  
+    <br>Retail sale via mail order houses or via Internet (NACE 47.91)
+    <br><a href="#policy">Privacy Policy</a> | <a href="#terms">Terms of Sale</a>
+  </footer>
+
+  <script>
+    function toggleLang() {
+      const elements = document.querySelectorAll("[data-en]");
+      elements.forEach(el => {
+        const en = el.getAttribute("data-en");
+        const pl = el.getAttribute("data-pl");
+        el.textContent = (el.textContent.trim() === en.trim()) ? pl : en;
+      });
+    }
+  </script>
+</body>
+</html>
